@@ -12,7 +12,11 @@
                 <span class="gid">{{ printf "%02d" (add $i 1) }}</span>
                 <h3>{{ $example.title }}</h3>
             </div>
+            {{- with $example.guide }}
+            <p class="install-guide"><a href="{{ .url }}">{{ .label }}</a></p>
+            {{- else }}
             <pre class="code"><code>{{ $example.code }}</code></pre>
+            {{- end }}
         </article>
         {{- end }}
     </div>
