@@ -35,7 +35,7 @@ This table is generated from `data/tools.yaml` by `scripts/catalog.py readme --w
 
 - The site is built with Hugo and deployed to GitHub Pages from Actions. `main` is the default branch; pull requests run build, catalog, and link checks.
 - Catalog entries live in `data/tools.yaml`. Each tool has a stable `id` used for its `#toy-<id>` anchor; listed repositories point their GitHub homepage at that anchor, so keep ids stable.
-- Install examples live in `data/install.yaml`; the local theme is intentionally tiny, with page chrome and repeated catalog pieces in `layouts/partials/`.
+- Each example in `data/install.yaml` supplies a `code` block or a `guide` with a `label` and `url`. Keep WinGet registration instructions in `mtg-winget` so the endpoint and source type stay together.
 - `file-finder` is listed, but its consent story is heavier than the read-only mail/calendar/task toys.
 - `todo` now publishes a real MSI release into the private WinGet feed.
 - Final `winget source add` / `winget install` proof still needs an elevated client-side pass.

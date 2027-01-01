@@ -420,6 +420,10 @@ ol {
     font-weight: 600;
 }
 
+.install-guide {
+    padding: 16px;
+}
+
 .code {
     background: var(--surface);
     color: var(--ink);

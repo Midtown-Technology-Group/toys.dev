@@ -1,6 +1,6 @@
 eyebrow: Run paths
 heading: Install Notes
-intro: Most tools are source-first for now. We only list a package here once we've proven the install path.
+intro: Most tools run from source. WinGet installation still needs verification on a Windows client with administrator rights.
 examples:
   - title: From source
     code: |-
@@ -10,8 +10,6 @@ examples:
       .\.venv\Scripts\python.exe -m pip install --upgrade pip
       .\.venv\Scripts\python.exe -m pip install -e .[dev]
   - title: Private WinGet pilot
-    code: |-
-      winget source add -n mtg-tools -a https://wonderful-pond-03cdbc40f.7.azurestaticapps.net
-      winget source update
-
-      # todo is published in the private feed at 0.1.1
+    guide:
+      label: Set up the Midtown WinGet source
+      url: https://github.com/Midtown-Technology-Group/mtg-winget#client-usage
